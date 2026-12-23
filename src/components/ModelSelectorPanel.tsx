@@ -5,6 +5,7 @@ import { useStore } from '../store'
 import Select from './Select'
 
 const TEXT_MODEL_DESCRIPTIONS: Record<(typeof TEXT_MODEL_VALUES)[number], string> = {
+  'gpt-6.3-astra': 'gpt-6.3 顶级旗舰文本模型。',
   'gpt-6.2-astra': 'gpt-6.2 顶级旗舰文本模型。',
   'gpt-6.2-sol': 'gpt-6.2 主力文本模型。',
   'gpt-6-astra': 'gpt-6 顶级旗舰文本模型。',

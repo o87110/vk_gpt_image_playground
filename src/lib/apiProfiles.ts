@@ -36,13 +36,13 @@ export function applyTextModelPrefix(model: string): string {
   return DEFAULT_TEXT_MODEL_PREFIX ? `${DEFAULT_TEXT_MODEL_PREFIX}/${model}` : model
 }
 export const TEXT_MODEL_VALUES = [
-  'gpt-6.2-astra', 'gpt-6.2-sol', 'gpt-6-astra', 'gpt-6.1-sol', 'gpt-6.1-terra', 'gpt-6-sol',
-  'gpt-6-luna',
+  'gpt-6.3-astra', 'gpt-6.2-astra', 'gpt-6.2-sol', 'gpt-6-astra',
+  'gpt-6.1-sol', 'gpt-6.1-terra', 'gpt-6-sol', 'gpt-6-luna',
 ] as const
 export const DEFAULT_TEXT_MODEL = TEXT_MODEL_VALUES[0]
 export const DEFAULT_RESPONSES_MODEL = applyTextModelPrefix(DEFAULT_TEXT_MODEL)
 // 识别旧默认值，以便切换 API 模式或导入配置。
-export const DEFAULT_RESPONSES_MODELS = [DEFAULT_RESPONSES_MODEL, applyTextModelPrefix('gpt-5.6-sol')]
+export const DEFAULT_RESPONSES_MODELS = [DEFAULT_RESPONSES_MODEL, applyTextModelPrefix('gpt-6.2-astra'), applyTextModelPrefix('gpt-5.6-sol')]
 export const DEFAULT_FAL_BASE_URL = 'https://fal.run'
 export const DEFAULT_FAL_MODEL = `openai/${DEFAULT_IMAGES_MODEL}`
 export const DEFAULT_OPENAI_PROFILE_ID = 'default-openai'

@@ -9,6 +9,7 @@ import SettingsModal from './SettingsModal'
 ;(globalThis as Record<string, unknown>).IS_REACT_ACT_ENVIRONMENT = true
 
 it.each([
+  ['gpt-6.2-astra', DEFAULT_IMAGES_MODEL],
   ['gpt-5.6-sol', DEFAULT_IMAGES_MODEL],
   ['custom-model', 'custom-model'],
 ])('从 Responses 切换到 Images 时正确处理已保存的模型 %s', (model, expected) => {
