@@ -33,9 +33,9 @@ describe('ModelSelectorPanel', () => {
     act(() => triggers[0].dispatchEvent(new MouseEvent('mouseout', { bubbles: true })))
     act(() => triggers[1].dispatchEvent(new MouseEvent('click', { bubbles: true })))
     expect(triggers[1].textContent).toBe(container.querySelector('[data-option-value]')?.textContent)
-    act(() => container.querySelector<HTMLElement>('[data-option-value="gpt-6.2-astra"]')!.click())
+    act(() => container.querySelector<HTMLElement>('[data-option-value="gpt-6.3-astra"]')!.click())
     act(() => triggers[1].dispatchEvent(new MouseEvent('mouseover', { bubbles: true })))
-    expect(document.body.textContent).toContain('gpt-6.2-astra\ngpt-6.2 顶级旗舰文本模型。')
+    expect(document.body.textContent).toContain('gpt-6.3-astra\ngpt-6.3 顶级旗舰文本模型。')
 
     act(() => triggers[1].dispatchEvent(new MouseEvent('click', { bubbles: true })))
     act(() => container.querySelector<HTMLElement>('[data-option-value="gpt-6.1-terra"]')!.click())
